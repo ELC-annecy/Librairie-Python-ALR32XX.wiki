@@ -1,21 +1,18 @@
 # Bienvenue sur la Librairie-Python-ALR32XX wiki !!!
 <body>
+<h2> INSTALLATION DES MODULES </h2>
 <div>
 Ici nous vous parlerons plus en détail de la bibliothèque ALR32XX. Tout d'abord Python est disponible et téléchargeable <strong> <a href="https://www.python.org/downloads/" title="Lien vers le téléchargement de Python"> ICI </a> </strong>. Après avoir installer python, il faut installer les modules <strong> <a href="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/ALR32XX.py" title="Lien vers le téléchargement de PySerial"> PySerial  </strong> et <strong>  ALR32XX </strong>. 
 Notons qu'il est possible d'installer la librairie pySerial depuis l'invité de commande en utilisant pip. Ici un <a href="https://pythonhosted.org/pyserial/pyserial.html" tile="Installation des librairies avec PIP"> lien </a> pour vous permettre de l'installer de cette façon. Une fois le module téléchargé, il faut l'insérer dans le code en utilisant la commande
 " from ALR32XX import * ". Lorsque l'on va compiler le programme, on ne détectera pas la librairie; c'est pourquoi il faut ajouter les lignes suivantes.
 <img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/1.png" alt="Configuration librairie ALR32XX"/>
-En effet, on import la bibliothèque "sys" et on utilise la commande "sys.path.insert(0, "dossier_ou_se_trouve_la_librairie").
-
-
-
-
-
-
-
-
-
-
+En effet, on import la bibliothèque "sys" et on utilise la commande "sys.path.insert(0, "dossier_ou_se_trouve_la_librairie"). Ces deux lignes vont nous permettre d'avoir accès au fichier ALR32XX.py qui contient notre classe avec toutes ses fonctions.
+</div>
+<h2> QUELQUES EXEMPLES EXPLICATIFS </h2>
+<h3> exemple_1 </h3>
+<div>
+Dans cette exemple, nous réalisons un programme qui appelle notre librairie et qui effectue quelques actions sur l'alimentation. Notons que notre classe nous permet de se connecter automatiquement au port de l'alimentation en y infirmant son nom ou manuellement en appelant la fonction Choix_port(). Ici, on règle les OVP, on écrit une tension sur les voioes 1,2 et 3, on mesure les tensions sur ces voies pour vérifier , on lit l'IDN de l'alimentation puis on test le mode parallèle de l'alimentation.
+<img src=" " alt="Mode automatique"/>
 
 
 
