@@ -13,13 +13,13 @@ En effet, on import la bibliothèque "sys" et on utilise la commande "sys.path.i
 <div>
 Dans cette exemple, nous réalisons un programme qui appelle notre librairie et qui effectue quelques actions sur l'alimentation. Notons que notre classe nous permet de se connecter automatiquement au port de l'alimentation en y infirmant son nom ou manuellement en appelant la fonction Choix_port(). Ici, on règle les OVP, on écrit une tension sur les voioes 1,2 et 3, on mesure les tensions sur ces voies pour vérifier , on lit l'IDN de l'alimentation puis on test le mode parallèle de l'alimentation.
 <img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/2.png" alt="Mode automatique"/>
-<p> Lien vers le code <strong> <a href=" https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Exemples/Exemple_1.py " title="Lien vers l'exemple_1"> ICI </strong> et <strong>  ALR32XX </strong> </p>
+<p> Lien vers le code <strong> <a href=" https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Exemples/Exemple_1.py " title="Lien vers l'exemple_1"> ICI </strong> </p>
 </div>
 <h3> Exemple_2 </h3>
 <div>
 Dans cette exemple, nous générons un signal sinus à l'aide de notre générateur de tension ALR3203. Voici une image de ce que nous affichons à l'aide de l'oscilloscope. 
 <img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/5.png" alt="Sinus"/>
-
+<p> Lien vers le code <strong> <a href=" " title="Lien vers l'exemple_2"> ICI </strong>
 </div>
 <h3> Exemple_3 </h3>
 <div>
