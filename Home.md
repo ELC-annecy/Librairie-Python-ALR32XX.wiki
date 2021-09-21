@@ -17,7 +17,8 @@ Dans cette exemple, nous réalisons un programme qui appelle notre librairie et 
 </div>
 <h3> Exemple_2 </h3>
 <div>
-
+Dans cette exemple, nous générons un signal sinus à l'aide de notre générateur de tension ALR3203.
+<img src=" " alt="Sinus"/>
 
 </div>
 <h3> Exemple_3 </h3>
