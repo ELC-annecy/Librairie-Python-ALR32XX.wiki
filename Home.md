@@ -18,7 +18,7 @@ Dans cette exemple, nous réalisons un programme qui appelle notre librairie et 
 <h3> Exemple_2 </h3>
 <div>
 Dans cette exemple, nous générons un signal sinus à l'aide de notre générateur de tension ALR3203.
-<img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/4.jpg" alt="Sinus"/>
+<img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/5.png" alt="Sinus"/>
 
 </div>
 <h3> Exemple_3 </h3>
