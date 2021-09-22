@@ -23,7 +23,9 @@ Dans cette exemple, nous générons un signal sinus à l'aide de notre générat
 </div>
 <h3> Exemple_3 </h3>
 <div>
-
+<img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/6.png" alt="Utilisation des bases de données"/>
+<img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/7.png" alt="Affichage de l'oscilloscope"/>
+<p> Lien vers le code <strong> <a href=" https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Exemples/Exemple_3.py " title="Lien vers l'exemple_2"> ICI </strong>
 
 </div>
 </body>
