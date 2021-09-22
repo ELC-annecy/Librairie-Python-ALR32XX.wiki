@@ -23,7 +23,7 @@ Dans cet exemple, nous générons un signal sinus à l'aide de notre générateu
 </div>
 <h3> Exemple_3 </h3>
 <div>
-<p> Dans cet exemple,  nous réalisons un programme permettant de générer un signal électrique en continue. En effet les données pour réaliser notre signal sont stockées dans une base de donnée à l'aide du module <a href="https://docs.python.org/3/library/sqlite3.html" title=" Documentation module  SQLite3" > SQLite3. Une fois les données stockées, nous les récupérons dans notre base de donnée et nous les envoyant à l'alimentation. Voici en bas une image de l'exécution de ce programme. </p>
+<p> Dans cet exemple,  nous réalisons un programme permettant de générer un signal électrique en continue. En effet les données pour réaliser notre signal sont stockées dans une base de donnée à l'aide du module <a href="https://docs.python.org/3/library/sqlite3.html" title=" Documentation module  SQLite3" > SQLite3 </a> . Une fois les données stockées, nous les récupérons dans notre base de donnée et nous les envoyant à l'alimentation. Voici en bas une image de l'exécution de ce programme. </p>
 <img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/6.png" alt="Utilisation des bases de données"/>
 <p>
 </P>
