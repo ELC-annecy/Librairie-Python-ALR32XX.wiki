@@ -30,7 +30,7 @@ Dans cet exemple, nous générons un signal sinus à l'aide de notre générateu
 <div>
 <p> Dans cet exemple,  nous réalisons un programme permettant de générer un signal électrique en continue. En effet les données pour réaliser notre signal sont stockées dans une base de donnée à l'aide du module <a href="https://docs.python.org/3/library/sqlite3.html" title=" Documentation module  SQLite3" > SQLite3 </a> . Une fois les données stockées, nous les récupérons dans notre base de donnée et nous les envoyant à l'alimentation. Voici en bas une image de l'exécution de ce programme. </p>
 <img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/6.png" alt="Utilisation des bases de données"/>
-<p>Voici plus bas ce à quoi ressemble notre signal. On constate bien qu'il s'agit d'un signal avec plusieurs impulsions variant en fonction du temps. En effet, il y a bien une impulsion visible à l'aide de l'oscilloscope à 2V, 10V, 15.5V, 32V et V.
+<p>Voici plus bas ce à quoi ressemble notre signal. On constate bien qu'il s'agit d'un signal avec plusieurs impulsions variant en fonction du temps. En effet, il y a bien une impulsion visible à l'aide de l'oscilloscope à 2V, 10V, 15.5V, 32V et 5V.
 </P>
 <img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/7.png" alt="Affichage de l'oscilloscope"/>
 <p> Lien vers le code <strong> <a href=" https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Exemples/Exemple_3.py " title="Lien vers l'exemple_2"> ICI </strong>
