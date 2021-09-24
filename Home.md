@@ -21,7 +21,8 @@ Dans cet exemple, nous réalisons un programme qui appelle notre librairie et qu
 </div>
 <h3> Exemple_2 </h3>
 <div>
-Dans cet exemple, nous générons un signal sinus à l'aide de notre générateur de tension ALR3203. Voici une image de ce que nous affichons à l'aide de l'oscilloscope. 
+<p>
+Dans cet exemple, nous générons un signal sinus à l'aide de notre générateur de tension ALR3203. Pour cela, nous utilisons les bibliothèques <a href="https://matplotlib.org/stable/users/index.html" title=" Documentation de la bibliothèque matplotlib"> matplotlib </a> et <a href="https://docs.python.org/3/library/math.html" title="Documentation bilbiothèque math" > math </a>. Voici une image de ce que nous affichons à l'aide de l'oscilloscope. </p>
 <img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/5.png" alt="Sinus"/>
 <p> Lien vers le code <strong> <a href=" https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Exemples/Exemple_2.py " title="Lien vers l'exemple_2"> ICI </strong>
 </div>
