@@ -9,7 +9,7 @@ Notons qu'il est possible d'installer la librairie pySerial depuis l'invité de 
 En effet, on import la bibliothèque "sys" et on utilise la commande "sys.path.insert(0, "dossier_ou_se_trouve_la_librairie"). Ces deux lignes vont nous permettre d'avoir accès au fichier ALR32XX.py qui contient notre classe avec toutes ses fonctions.
 </p>
 <p>
-Une autre méthode consiste à installer notre librairie dans le dossier <strong> python path </strong>. Pour effectuer cela, je vous laisse suivre le tuto suivant: <a href="https://python.doctor/page-python-path-pythonpath" title="Lien vers le tuto python path"> Tutoriel installation module dans python path.  
+Une autre méthode consiste à installer notre librairie à l'aide de l'outil <strong> pip </strong> à l'aide de l'instruction suivante: <strong> python -m pip install nom_du_module </strong>.
 </p>
 </div>
 <h2> QUELQUES EXEMPLES EXPLICATIFS </h2>
