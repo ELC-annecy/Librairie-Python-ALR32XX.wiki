@@ -9,7 +9,8 @@ Notons qu'il est possible d'installer la librairie pySerial depuis l'invité de 
 En effet, on import la bibliothèque "sys" et on utilise la commande "sys.path.insert(0, "dossier_ou_se_trouve_la_librairie"). Ces deux lignes vont nous permettre d'avoir accès au fichier ALR32XX.py qui contient notre classe avec toutes ses fonctions.
 </p>
 <p>
-Une autre méthode consiste à installer notre librairie à l'aide de l'outil <strong> pip </strong> en utilisant dans notre invité de commande l'instruction suivante : <strong> python -m pip install Library-ALR32XX </strong>. En effet, nous avions empaqueté notre librairie directement sur PyPI afin que toute la communauté Python puisse en profiter.
+Une autre méthode consiste à installer notre librairie à l'aide de l'outil <strong> pip </strong> en utilisant dans notre invité de commande l'instruction suivante : <strong> python -m pip install Library-ALR32XX </strong>. En effet, nous avions empaqueté notre librairie directement sur <a href=" " title=" Page de téléchargement de la librairie ALR32XX " PyPI </a> afin que toute la communauté Python puisse en profiter. Voici comment l'appeler une fois notre librairie téléchargée <img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/1.png" alt="Appel de la librairie ALR32XX"/>.
+
 </p>
 </div>
 <h2> QUELQUES EXEMPLES EXPLICATIFS </h2>
