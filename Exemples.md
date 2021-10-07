@@ -1,17 +1,22 @@
 
-<h2> QUELQUES EXEMPLES EXPLICATIFS </h2>
-<h3> Exemple_1 </h3>
-<div>
-Dans cet exemple, nous réalisons un programme qui appelle notre librairie et qui effectue quelques actions sur l'alimentation. Notons que notre classe nous permet de se connecter automatiquement au port de l'alimentation en y infirmant son nom ou manuellement en appelant la fonction Choix_port(). Ici, on règle les OVP, on écrit une tension sur les voioes 1,2 et 3, on mesure les tensions sur ces voies pour vérifier , on lit l'IDN de l'alimentation puis on test le mode parallèle de l'alimentation.
-<img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/2.png" alt="Mode automatique"/>
-<p> Lien vers le code <strong> <a href=" https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Exemples/Exemple_1.py " title="Lien vers l'exemple_1"> ICI </strong> </p>
-</div>
-<h3> Exemple_2 </h3>
-<div>
+#Exemples d'utilisation de la librairie
+
+Veuillez trouver plus de détail sur le <a href="https://elc-construction-electronique.gitbook.io/librairie-python-alr32xx/">Gitbook</a> à la rubrique <"a href="https://elc-construction-electronique.gitbook.io/librairie-python-alr32xx/exemples/modification-tension-courant">"Exemples"</a>
+
+<h2> Exemple_1 </h2>
 <p>
-Dans cet exemple, nous générons un signal sinus à l'aide de notre générateur de tension ALR3203. Pour cela, nous utilisons les bibliothèques <a href="https://matplotlib.org/stable/users/index.html" title=" Documentation de la bibliothèque matplotlib"> matplotlib </a> et <a href="https://docs.python.org/3/library/math.html" title="Documentation bilbiothèque math" > math </a>. Voici une image de ce que nous affichons à l'aide de l'oscilloscope. </p>
-<img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Images/5.png" alt="Sinus"/>
-<p> Lien vers le code <strong> <a href=" https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Exemples/Exemple_2.py " title="Lien vers l'exemple_2"> ICI </strong>
+Dans cet <a href="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Exemples/Exemple_1.py">exemple 1</a>, nous réalisons un programme qui appelle notre librairie et qui effectue quelques actions sur l'alimentation ALR3206T. Notons que notre classe nous permet de se connecter automatiquement au port de l'alimentation en y infirmant son nom ou manuellement en appelant la fonction Choix_port(). Ici, on règle les OVP, on écrit une tension sur les voies 1,2 et 3, on mesure les tensions sur ces voies pour vérifier , on lit l'IDN de l'alimentation puis on test le mode parallèle de l'alimentation.
+<img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/DocumentationImages/2.png" alt="Mode automatique"/>
+</p>
+
+<h2> Exemple_2 </h2>
+<p>
+Dans ce <a href="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Exemples/Exemple_2.py">2e exemple</a>, nous générons un signal sinus à l'aide de notre générateur de tension ALR3203 et nous mesurons le courant pour l'afficher sous forme d'un graphique. Pour cela, nous utilisons les bibliothèques <a href="https://matplotlib.org/stable/users/index.html" title=" Documentation de la bibliothèque matplotlib"> matplotlib </a> et <a href="https://docs.python.org/3/library/math.html" title="Documentation bilbiothèque math" > math </a>. 
+On peut voir sur un oscilloscope le sinus en sortie de l'alimentation et à droite le graphique affiché par la lecture du courant : 
+<img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Documentation/Images/exemple_sinus.png" alt="Sinus"/>
+
+</p>
+
 </div>
 <h3> Exemple_3 </h3>
 <div>
