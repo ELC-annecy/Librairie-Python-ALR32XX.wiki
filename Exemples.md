@@ -3,7 +3,7 @@ Veuillez trouver plus de détail sur le <a href="https://elc-construction-electr
 <h2> Exemple_1 </h2>
 <p>
 Dans cet <a href="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Exemples/Exemple_1.py">exemple 1</a>, nous réalisons un programme qui appelle notre librairie et qui effectue quelques actions sur l'alimentation ALR3206T. Notons que notre classe nous permet de se connecter automatiquement au port de l'alimentation en y infirmant son nom ou manuellement en appelant la fonction Choix_port(). Ici, on règle les OVP, on écrit une tension sur les voies 1,2 et 3, on mesure les tensions sur ces voies pour vérifier , on lit l'IDN de l'alimentation puis on test le mode parallèle de l'alimentation.
-<img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Documentation/Images/2.png" alt="Mode automatique"/>
+<img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Documentation/Images/exemple_connect.png" alt="Mode automatique"/>
 </p>
 
 <h2> Exemple_2 </h2>
