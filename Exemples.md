@@ -17,5 +17,4 @@ On peut voir sur un oscilloscope le sinus en sortie de l'alimentation et à droi
 <p>
 Dans ce <a href="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Exemples/Exemple_3.py">3e exemple</a>,  nous réalisons un programme permettant de générer un signal quelconque, décidé par l'utilisateur. Les données pour réaliser le signal sont stockées dans une base de donnée à l'aide du module <a href="https://docs.python.org/3/library/sqlite3.html" title=" Documentation module  SQLite3" > SQLite3 </a>. Une fois les données stockées, elles sont récupérées de la base de données et envoyées à l'alimentation. En connectant la sortie de l'alimentation à l'oscilloscope on obtient la forme suivante : 
 <img src="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Documentation/Images/exemple_aleat_scope.png" alt="Affichage de l'oscilloscope"/>
-On constate bien qu'il s'agit d'un signal avec plusieurs impulsions variant en fonction du temps. En effet, il y a bien une impulsion visible à l'aide de l'oscilloscope à 2V, 10V, 15.5V, 32V et 5V.
 </P>
