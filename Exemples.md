@@ -1,4 +1,4 @@
-Veuillez trouver plus de détail sur le <a href="https://elc-construction-electronique.gitbook.io/librairie-python-alr32xx/">Gitbook</a> à la rubrique <"a href="https://elc-construction-electronique.gitbook.io/librairie-python-alr32xx/exemples/modification-tension-courant">"Exemples"</a>
+Veuillez trouver plus de détail sur le <a href="https://elc-construction-electronique.gitbook.io/librairie-python-alr32xx/">Gitbook</a> à la rubrique <a href="https://elc-construction-electronique.gitbook.io/librairie-python-alr32xx/exemples/modification-tension-courant">"Exemples"</a>
 
 <h2> Exemple_1 </h2>
 <p>
