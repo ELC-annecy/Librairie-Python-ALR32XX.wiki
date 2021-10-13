@@ -34,7 +34,7 @@ Dans ce <a href="https://github.com/elc-construction-electronique/Librairie-Pyth
 
 <h1 id="EN">English version</h1>
 
-Please find more details on the <a href="https://elc-construction-electronique.gitbook.io/alr32xx-python-library-documentation-en/">Gitbook</a> at <a href="https://elc-construction-electronique.gitbook.io/alr32xx-python-library-documentation-en/exemples/modification-tension-courantt">"Examples"</a>
+Please find more details on the <a href="https://elc-construction-electronique.gitbook.io/alr32xx-python-library-documentation-en/">Gitbook</a> at <a href="https://elc-construction-electronique.gitbook.io/alr32xx-python-library-documentation-en/exemples/modification-tension-courant">"Examples"</a>
 
 <h2> 1st example</h2>
 <p>
