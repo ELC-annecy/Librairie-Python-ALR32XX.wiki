@@ -104,7 +104,7 @@ The program works in the form of a class, it is necessary to declare an object w
 If the attempt fails, you will be asked to connect the power supply manually via the Choix_port() function. This function will list your active ports and ask you to enter the number of the one to connect:</br>
 <img src=https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/blob/main/Documentation/Images/connect_manuel.PNG alt="Manually connect to power">
 </br>
-Once the connection is successful, you can use the library. For example X.Mesure_tension() to measure the voltage of your ALR3203. A list of available functions is given in the <a href="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/tree/main/Documentation">documentation</a> and on the <a href="https://elc-construction-electronique.gitbook.io/librairie-python-alr32xx/utilisation-de-la-librairie-python/installation-de-la-librairie">Gitbook</a>
+Once the connection is successful, you can use the library. For example X.Mesure_tension() to measure the voltage of your ALR3203. A list of available functions is given in the <a href="https://github.com/elc-construction-electronique/Librairie-Python-ALR32XX/tree/main/Documentation">documentation</a> and on the <a href="https://app.gitbook.com/s/-Mk6VnTs-J9312_UKt_v/utilisation-de-la-librairie-python/installation-de-la-librairie">Gitbook</a>
 </p>
 
 
