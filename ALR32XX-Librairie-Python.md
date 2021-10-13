@@ -1,3 +1,5 @@
+<h3> <a href="#EN"> English version bellow</a> </h3>
+
 Documentation complète de la librairie : https://elc-construction-electronique.gitbook.io/librairie-python-alr32xx/
 
 
